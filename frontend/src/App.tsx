@@ -21,6 +21,7 @@ import Nav from "./components/Nav";
 import ErrorBoundary from "./components/ErrorBoundary";
 import StudentAssignmentsPage from "./pages/StudentAssignmentsPage";
 import StudentAssignmentDetailPage from "./pages/StudentAssignmentDetailPage";
+import CheckpointsPage from "./pages/CheckpointsPage";
 import PageTitle from "./components/PageTitle";
 function ProtectedRoute({
   role,
@@ -179,6 +180,16 @@ export default function App() {
               </ProtectedRoute>
             }
           />
+                   <Route
+            path="/checkpoints"
+            element={
+              <ProtectedRoute role={role}>
+                <CheckpointsPage />
+              </ProtectedRoute>
+            }
+          />
+         
+         
           <Route
             path="/exams"
             element={
